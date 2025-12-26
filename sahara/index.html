@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mobile Shop Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <h1>📱 sahara mobile shop</h1>
+
+  <div class="card">
+    <h2>Add Customer</h2>
+    <div class="grid">
+      <input id="company" placeholder="Company">
+      <input id="model" placeholder="Model">
+      <input id="imei" placeholder="IMEI">
+      <input id="aadhaar" placeholder="Aadhaar Number">
+      <input id="name" placeholder="Customer Name">
+      <input type="file" id="photo" accept="image/*">
+    </div>
+    <button class="primary" onclick="saveRecord()">Save Record</button>
+  </div>
+
+  <div class="card">
+    <h2>Search</h2>
+    <div class="search">
+      <input id="searchInput" placeholder="Search by model / IMEI / name">
+      <button onclick="searchRecord()">Search</button>
+      <button onclick="loadTable()">Show All</button>
+      <button class="export" onclick="exportToExcel()">Export Excel</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Photo</th>
+          <th>Company</th>
+          <th>Model</th>
+          <th>IMEI</th>
+          <th>Aadhaar</th>
+          <th>Name</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+</div>
+<script>
+  
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+
